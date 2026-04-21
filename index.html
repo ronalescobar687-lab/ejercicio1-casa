@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACFO Admin - Carnaval</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+    <div class="bg-primary p-3 d-md-none text-white shadow sticky-top d-flex justify-content-between align-items-center">
+        <h5 class="m-0 fw-bold">ACFO 2026</h5>
+        <button class="btn btn-warning btn-sm fw-bold" data-bs-toggle="offcanvas" data-bs-target="#menuCarnaval">
+        ☰ Menú
+        </button>
+    </div>
+    <div class="container-fluid">
+        <div class="row">
+
+            <div class="offcanvas-md offcanvas-start bg-dark text-white position-fixed col-md-3 col-lg-2 vh-100 shadow p-4"
+
+            tabindex="-1" id="menuCarnaval">
+
+                <div class="offcanvas-header d-md-none border-bottom border-secondary mb-3">
+                    <h5 class="offcanvas-title text-warning fw-bold">Opciones</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+            </div>
+            <div class="offcanvas-body d-flex flex-column gap-2">
+                <h4 class="text-warning mb-4 d-none d-md-block fw-bold border-bottom pb-2">ACFO Admin</h4>
+                <a href="#" class="d-block bg-primary text-white p-3 rounded text-decoration-none shadow-sm">👑 Diabladas</a>
+                <a href="#" class="d-block bg-secondary bg-opacity-25 text-white p-3 rounded text-decoration-none">🎺
+
+                Morenadas</a>
+
+                <a href="#" class="d-block bg-secondary bg-opacity-25 text-white p-3 rounded text-decoration-none">🥁 Bandas</a>
+                <a href="#" class="d-block bg-danger text-white p-3 rounded text-decoration-none mt-auto text-center">Cerrar
+
+                Sesión</a>
+
+            </div>
+        </div>
+        <div class="col-12 col-md-9 offset-md-3 col-lg-10 offset-lg-2 p-4 p-md-5">
+            <h2 class="text-primary fw-bold mb-4">Panel General del Carnaval</h2>
+            <div class="row mb-5">
+                <div class="col-12 col-md-4 mb-3 mb-md-0">
+                    <div class="bg-white p-4 rounded-4 shadow-sm border-start border-4 border-primary">
+                        <h5 class="text-muted">Bailarines Inscritos</h5>
+                        <h1 class="fw-bold text-dark m-0">45,200</h1>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 mb-3 mb-md-0">
+                    <div class="bg-white p-4 rounded-4 shadow-sm border-start border-4 border-success">
+                        <h5 class="text-muted">Ruta Oficial</h5>
+                        <h1 class="fw-bold text-success m-0">100% OK</h1>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <div class="bg-danger bg-gradient text-white p-4 rounded-4 shadow">
+                        <h5>Alertas Seguridad</h5>
+                        <h1 class="fw-bold m-0">3 Puntos</h1>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white p-5 rounded-4 shadow-sm border">
+                <h4 class="text-secondary fw-bold mb-4">Últimos Conjuntos Registrados</h4>
+                <p class="fs-5 text-muted">Aquí irá la tabla de datos conectada a la base de datos...</p>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
